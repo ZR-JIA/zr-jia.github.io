@@ -147,6 +147,19 @@ description: "Curriculum Vitae of Zhengrong Jia — AI researcher with expertise
     </section>
 
     <section class="content-section">
+      <p class="section-label">Professional Memberships</p>
+      <div class="cv-entries">
+        <div class="cv-entry">
+          <div class="cv-entry-header">
+            <span class="cv-entry-title">Graduate Student Member</span>
+            <span class="cv-entry-date">Nov 2026 – Present</span>
+          </div>
+          <p class="cv-entry-org"><a href="https://www.ieee.org/" target="_blank" rel="noopener noreferrer">IEEE</a> &mdash; Kuala Lumpur Subsection; IEEE Young Professionals</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
       <p class="section-label">Engineering Projects</p>
       <div class="cv-entries">
 
