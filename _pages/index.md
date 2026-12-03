@@ -11,7 +11,7 @@ description: "AI researcher specializing in Clinical AI and deep learning for el
   <section class="hero">
     <div class="hero-left">
       <h1 class="hero-name">Zhengrong Jia</h1>
-      <p class="hero-slogan">It’s never too late to begin again.</p>
+      <p class="hero-slogan">Work in progress.</p>
       <p class="hero-opportunity">Seeking MPhil and PhD positions for Fall 2027 entry.</p>
       <div class="hero-roles">
         <div class="hero-role">
